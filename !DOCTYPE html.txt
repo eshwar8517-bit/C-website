@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aranyanii - Sustainable Seaweed Tableware</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f0faf0; color: #2d4a2d; }
+    header { background: #2f7a2f; color: white; padding: 20px; text-align: center; }
+    h1 { margin: 0; font-size: 2.5em; }
+    .hero { text-align: center; padding: 20px; }
+    .hero img { max-width: 100%; height: auto; border-radius: 10px; }
+    section { max-width: 800px; margin: 30px auto; padding: 0 20px; }
+    h2 { color: #276627; }
+    ul { list-style: none; padding: 0; }
+    ul li { padding: 10px 0; border-bottom: 1px solid #c8e6c9; }
+    .cta { text-align: center; margin: 30px 0; }
+    .button {
+      background-color: #4caf50;
+      color: white;
+      padding: 15px 30px;
+      margin: 10px;
+      border: none;
+      border-radius: 5px;
+      font-size: 1.2em;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+    }
+    footer {
+      background: #1e4d1e;
+      color: white;
+      text-align: center;
+      padding: 15px 10px;
+      margin-top: 40px;
+    }
+    .social-links a {
+      color: #a9d5a9;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .social-links a:hover {
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Aranyanii</h1>
+    <p>Eco-friendly Seaweed Biodegradable Tableware</p>
+  </header>
+
+  <div class="hero">
+    <img src="https://example.com/seaweed-tableware.jpg" alt="Seaweed Tableware" />
+  </div>
+
+  <section>
+    <h2>Why Choose Aranyanii?</h2>
+    <ul>
+      <li>100% Biodegradable & Compostable</li>
+      <li>Made from Natural Seaweed - Sustainable & Renewable</li>
+      <li>Durable and Stylish Design</li>
+      <li>Includes Plates, Cups, Spoons, Straws, and Bowls</li>
+      <li>Helps Reduce Plastic Pollution</li>
+    </ul>
+  </section>
+
+  <section class="cta">
+    <a href="mailto:info@aranyanii.com" class="button">Order Now</a>
+    <a href="mailto:info@aranyanii.com?subject=Free Sample Request" class="button">Get a Free Sample</a>
+  </section>
+
+  <footer>
+    <p>Contact us: info@aranyanii.com | +91-XXXXXXXXXX</p>
+    <div class="social-links">
+      <a href="https://instagram.com/aranyanii" target="_blank">Instagram</a>
+      <a href="https://facebook.com/aranyanii" target="_blank">Facebook</a>
+      <a href="https://linkedin.com/company/aranyanii" target="_blank">LinkedIn</a>
+    </div>
+  </footer>
+</body>
+</html>
